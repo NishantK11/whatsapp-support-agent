@@ -2,7 +2,7 @@
 
 > An AI agent on the official WhatsApp Cloud API that answers customer FAQs for small Indian businesses and hands complex chats to a human.
 
-**Status:** 🚧 Building in public (started Dec 2026). This README is the design. Code is added as each roadmap item works.
+**Status:** This README is the design. Code is added as each roadmap item works.
 
 ---
 
